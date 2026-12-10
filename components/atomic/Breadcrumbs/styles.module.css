@@ -1,0 +1,44 @@
+@import url("../../../styles/global.css");
+
+.nav {
+  margin-bottom: var(--spacing-m);
+  font-family: var(--font-stack);
+  font-size: 0.9rem;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2xs);
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.item {
+  display: inline-flex;
+  gap: var(--spacing-2xs);
+  align-items: center;
+}
+
+.item + .item::before {
+  color: var(--rubin-teal-light);
+  content: "/";
+}
+
+.link {
+  font-weight: var(--font-weight-semibold);
+  color: var(--rubin-teal);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--rubin-turquoise-dark);
+  text-decoration: underline;
+}
+
+.current {
+  font-weight: var(--font-weight-bold);
+  color: var(--rubin-teal-dark);
+}

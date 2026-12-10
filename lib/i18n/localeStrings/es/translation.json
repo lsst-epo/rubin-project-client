@@ -1,0 +1,36 @@
+{
+  "english-site-name": "English",
+  "espanol-site-name": "Español",
+  "language-select-label": "Idioma",
+  "localize-content": "Localizar el contenido del sitio",
+  "homepage": "Página de inicio del Observatorio Vera C. Rubin",
+  "skip-to-content": "Saltar al contenido principal",
+  "toggle-nav": "Alternar menú de navegación",
+  "toggle-search": "Alternar búsqueda",
+  "search-placeholder": "Escribe tu búsqueda y presiona enter…",
+  "search-site": "Buscar en el sitio web",
+  "submit-search": "Enviar búsqueda",
+  "read-more": "Leer más",
+  "related-content": "Contenido relacionado",
+  "error-title": "Error",
+  "error-text": "Ha ocurrido un error.",
+  "page-not-found-title": "Página no encontrada",
+  "page-not-found-text": "La página que buscas no fue encontrada.",
+  "locale-fallback": {
+    "banner": "Esta página aún no está disponible en el idioma seleccionado. Se muestra la versión en inglés."
+  },
+  "auth": {
+    "log_in": "Iniciar sesión",
+    "log_out": "Cerrar sesión",
+    "logged_in_as": "Sesión iniciada como {{name}}",
+    "logged_out": "Sesión cerrada",
+    "sign_up": "Registrarse",
+    "restricted_title": "Autenticación requerida",
+    "restricted_message": "Por favor inicia sesión para acceder a esta página restringida."
+  },
+  "footer": {
+    "links-label": "Enlaces del pie de página",
+    "social-label": "Redes sociales del Observatorio Vera C. Rubin",
+    "supporters-alt": "Logotipos de las agencias financiadoras: Observatorio Vera C. Rubin, Fundación Nacional de Ciencias de EE. UU. (NSF) y Departamento de Energía de EE. UU. (DOE)"
+  }
+}

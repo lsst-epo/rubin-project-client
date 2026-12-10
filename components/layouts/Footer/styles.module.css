@@ -1,0 +1,52 @@
+@import url("../../../styles/global.css");
+
+.footer {
+  width: 100%;
+  margin-top: var(--spacing-2xl);
+  font-family: var(--font-stack);
+  color: var(--rubin-turquoise-100);
+  background-color: var(--rubin-teal-deep);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  max-width: var(--container-regular);
+  padding: var(--spacing-xl) var(--spacing-l);
+  margin: 0 auto;
+}
+
+.colophonBlock {
+  width: 100%;
+}
+
+.colophon {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--rubin-gray-100);
+}
+
+.colophon a {
+  color: var(--rubin-turquoise);
+  text-decoration: underline;
+}
+
+.colophon a:hover {
+  color: var(--rubin-turquoise-200);
+}
+
+.sponsorsBlock {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--spacing-m);
+  border-top: 1px solid var(--rubin-teal-dark);
+}
+
+.sponsorsLogo {
+  display: block;
+  width: 100%;
+  max-width: 52rem;
+  height: auto;
+  object-fit: contain;
+}

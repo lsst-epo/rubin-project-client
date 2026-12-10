@@ -1,0 +1,35 @@
+@import url("../../../styles/global.css");
+
+.nav {
+  padding: var(--spacing-m) var(--spacing-l);
+  font-family: var(--font-stack);
+  background-color: var(--rubin-teal-darker);
+  border-bottom: 1px solid var(--rubin-teal);
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-s) var(--spacing-l);
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.item {
+  margin: 0;
+}
+
+.link {
+  font-size: 0.95rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--rubin-turquoise-100);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--rubin-turquoise);
+  text-decoration: underline;
+}

@@ -1,0 +1,40 @@
+@import url("../../../styles/global.css");
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: var(--spacing-xs) var(--spacing-m);
+  font-family: var(--font-stack);
+  font-size: 0.95rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+.info {
+  color: var(--rubin-white);
+  background-color: var(--rubin-teal);
+  border-bottom: 2px solid var(--rubin-turquoise);
+}
+
+.warning {
+  color: var(--rubin-black);
+  background-color: var(--rubin-turquoise-100);
+  border-top: 2px solid var(--rubin-teal-light);
+}
+
+.stickyTop {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.stickyBottom {
+  position: sticky;
+  bottom: 0;
+  z-index: 30;
+}
+
+.text {
+  margin: 0;
+}

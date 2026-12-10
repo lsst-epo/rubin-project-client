@@ -1,0 +1,56 @@
+@import url("../../../styles/global.css");
+
+.header {
+  font-family: var(--font-stack);
+}
+
+.default {
+  padding: var(--spacing-l) 0 var(--spacing-m);
+  margin-bottom: var(--spacing-l);
+  border-bottom: 3px solid var(--rubin-turquoise);
+}
+
+.hero {
+  padding: var(--spacing-2xl) var(--spacing-l);
+  margin-bottom: var(--spacing-xl);
+  color: var(--rubin-white);
+  background: linear-gradient(
+    135deg,
+    var(--rubin-teal-deep) 0%,
+    var(--rubin-teal-dark) 50%,
+    var(--rubin-teal) 100%
+  );
+  border-bottom: 4px solid var(--rubin-turquoise);
+  border-radius: var(--radius-md);
+}
+
+.eyebrow {
+  margin: 0 0 var(--spacing-2xs);
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--rubin-turquoise);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.default .eyebrow {
+  color: var(--rubin-teal-light);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  font-weight: var(--font-weight-black);
+  line-height: 1.15;
+}
+
+.description {
+  max-width: 48rem;
+  margin: var(--spacing-s) 0 0;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.hero .description {
+  color: var(--rubin-turquoise-100);
+}

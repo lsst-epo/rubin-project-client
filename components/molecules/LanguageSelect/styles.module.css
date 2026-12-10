@@ -1,0 +1,41 @@
+@import url("../../../styles/global.css");
+
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-stack);
+}
+
+.group {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.2rem;
+  background-color: var(--rubin-teal-darker);
+  border: 1px solid var(--rubin-turquoise-dark);
+  border-radius: var(--radius-sm);
+}
+
+.button {
+  padding: 0.25rem 0.6rem;
+  font-family: var(--font-stack);
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--rubin-turquoise-100);
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  border-radius: 0.2rem;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.button:hover {
+  color: var(--rubin-white);
+  background-color: var(--rubin-teal);
+}
+
+.active {
+  color: var(--rubin-teal-deep);
+  background-color: var(--rubin-turquoise);
+}

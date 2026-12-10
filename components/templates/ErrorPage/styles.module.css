@@ -1,0 +1,6 @@
+@import url("../../../styles/global.css");
+
+.errorContainer {
+  width: 100%;
+  font-family: var(--font-stack);
+}

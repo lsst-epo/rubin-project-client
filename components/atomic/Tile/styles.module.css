@@ -1,0 +1,118 @@
+@import url("../../../styles/global.css");
+
+.cardLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-stack);
+  color: var(--rubin-black);
+  background-color: var(--rubin-off-white);
+  border-top: 4px solid var(--rubin-turquoise);
+  border-radius: var(--radius-md);
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.tile:hover {
+  background-color: var(--rubin-turquoise-100);
+  box-shadow: 0 8px 24px rgb(12 74 71 / 14%);
+  transform: translateY(-2px);
+}
+
+.featured {
+  color: var(--rubin-white);
+  background-color: var(--rubin-teal-dark);
+  border-top-color: var(--rubin-turquoise);
+}
+
+.featured:hover {
+  background-color: var(--rubin-teal);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--rubin-teal-deep);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--spacing-2xs);
+  padding: var(--spacing-m);
+}
+
+.pretitle {
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--rubin-teal-light);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.featured .pretitle {
+  color: var(--rubin-turquoise);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: var(--font-weight-bold);
+  line-height: 1.25;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: var(--rubin-gray-200);
+}
+
+.featured .subtitle {
+  color: var(--rubin-turquoise-100);
+}
+
+.text {
+  margin: var(--spacing-2xs) 0 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--spacing-s);
+  margin-top: auto;
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--rubin-white);
+  background-color: var(--rubin-teal);
+  border-radius: var(--radius-sm);
+}
+
+.featured .ctaButton {
+  color: var(--rubin-teal-deep);
+  background-color: var(--rubin-turquoise);
+}

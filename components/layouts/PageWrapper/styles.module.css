@@ -1,0 +1,15 @@
+@import url("../../../styles/global.css");
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--container-regular);
+  padding: var(--spacing-xl) var(--spacing-l);
+  margin: 0 auto;
+}

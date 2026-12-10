@@ -1,0 +1,10 @@
+@import url("../../../styles/global.css");
+
+.homeContainer {
+  width: 100%;
+  font-family: var(--font-stack);
+}
+
+.grid {
+  margin-top: var(--spacing-xl);
+}

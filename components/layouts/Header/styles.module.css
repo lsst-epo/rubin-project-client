@@ -1,0 +1,48 @@
+@import url("../../../styles/global.css");
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 25;
+  width: 100%;
+  font-family: var(--font-stack);
+  color: var(--rubin-white);
+  background-color: var(--rubin-teal-deep);
+  border-bottom: 3px solid var(--rubin-turquoise);
+  box-shadow: 0 4px 16px rgb(2 26 24 / 25%);
+}
+
+.upperBar {
+  background-color: var(--rubin-teal-dark);
+  border-bottom: 1px solid var(--rubin-teal);
+}
+
+.upperInner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-m);
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-wide);
+  padding: var(--spacing-s) var(--spacing-l);
+  margin: 0 auto;
+}
+
+.controls {
+  display: flex;
+  gap: var(--spacing-s);
+  align-items: center;
+}
+
+.lowerBar {
+  background-color: var(--rubin-teal);
+}
+
+.lowerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-wide);
+  padding: 0.35rem var(--spacing-l);
+  margin: 0 auto;
+}

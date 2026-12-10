@@ -1,0 +1,36 @@
+{
+  "english-site-name": "English",
+  "espanol-site-name": "Español",
+  "language-select-label": "Language",
+  "localize-content": "Localize site content",
+  "homepage": "Vera C. Rubin Observatory Homepage",
+  "skip-to-content": "Skip to main content",
+  "toggle-nav": "Toggle navigation menu",
+  "toggle-search": "Toggle search",
+  "search-placeholder": "Write your search and hit enter…",
+  "search-site": "Search the website",
+  "submit-search": "Submit search",
+  "read-more": "Read more",
+  "related-content": "Related content",
+  "error-title": "Error",
+  "error-text": "There has been an error.",
+  "page-not-found-title": "Page not found",
+  "page-not-found-text": "The page you're looking for was not found.",
+  "locale-fallback": {
+    "banner": "This page is not yet available in your selected language. Showing the English version."
+  },
+  "auth": {
+    "log_in": "Log in",
+    "log_out": "Log out",
+    "logged_in_as": "Logged in as {{name}}",
+    "logged_out": "Logged out",
+    "sign_up": "Sign up",
+    "restricted_title": "Authentication Required",
+    "restricted_message": "Please sign in to access this restricted page."
+  },
+  "footer": {
+    "links-label": "Footer Links",
+    "social-label": "Vera C. Rubin Observatory Social Media",
+    "supporters-alt": "Funding agency logos: Vera C. Rubin Observatory, U.S. National Science Foundation (NSF), and U.S. Department of Energy (DOE)"
+  }
+}
